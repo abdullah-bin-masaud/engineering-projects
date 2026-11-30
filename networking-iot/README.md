@@ -1,4 +1,4 @@
-# Networking & IoT
+# Networking
 
 Socket programming over TCP/IP and live telemetry streaming.
 
